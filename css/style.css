@@ -63,7 +63,7 @@ nav a:hover {
 
 .card-uzbek  { background: #b8866a; }
 .card-spain  { background: #b89a40; }
-.card-russia { background: #7a9aad; }
+.card-russia { background: url('images/main/Russiamnbg.png') no-repeat center center / cover; }
 
 .card-country {
   font-size: 13px;
