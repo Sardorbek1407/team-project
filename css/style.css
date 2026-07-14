@@ -61,9 +61,9 @@ nav a:hover {
   position: relative;
 }
 
-.card-uzbek  { background: #b8866a; }
-.card-spain  { background: #b89a40; }
-.card-russia { background: url('images/main/Russiamnbg.png') no-repeat center center / cover; }
+.card-uzbek  { background: url('../images/main/Uzbekistanmnbg.png')no-repeat center center / cover; }
+.card-spain  { background: url('../images/main/Spainmnbg.png') no-repeat center center / cover; }
+.card-russia { background: url('../images/main/Russiamnbg.png') no-repeat center center / cover; }
 
 .card-country {
   font-size: 13px;
