@@ -50,6 +50,7 @@ nav a:hover {
 .cards {
   display: flex;
   flex: 1;
+  flex-direction: row;
 }
 
 /* Single card */
@@ -61,9 +62,11 @@ nav a:hover {
   position: relative;
 }
 
-.card-uzbek  { background: url('../images/main/Uzbekistanmnbg.png')no-repeat center center / cover; }
-.card-spain  { background: url('../images/main/Spainmnbg.png') no-repeat center center / cover; }
-.card-russia { background: url('../images/main/Russiamnbg.png') no-repeat center center / cover; }
+.card:hover
+
+.card-uzbek  { background-image: url('../images/uzbekistan/uz.svg');background-repeat: no-repeat;  background-size: cover;}
+.card-spain  { background-image: url('../images/spain/es.svg'); background-repeat: no-repeat; background-size: cover;}
+.card-russia { background-image: url('../images/russia/ru.svg'); background-repeat: no-repeat;  background-size: cover;}
 
 .card-country {
   font-size: 13px;
